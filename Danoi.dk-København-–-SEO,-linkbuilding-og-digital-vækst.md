@@ -10,7 +10,7 @@ Vi har gennem årene arbejdet med en række forskellige virksomheder og hjemmesi
 [Supermacservice.dk](https://www.supermacservice.dk/)
  – i dag en af Danmarks stærkeste sider inden for Mac reparation, som vi har hjulpet til tops på Google med en kombination af teknisk SEO, indholdsoptimering og stærk linkbuilding.
 
-[Braindblend.dk](https://braindblend.dk/)
+[Brainblend.dk](https://brainblend.dk/)
  – et projekt hvor vi via målrettet SEO og annoncering fik skabt betydelig vækst i organisk trafik og konverteringer.
 
 [Applegenbrug.dk](https://applegenbrug.dk/)
