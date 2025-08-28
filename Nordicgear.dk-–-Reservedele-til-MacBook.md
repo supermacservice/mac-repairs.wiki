@@ -1,85 +1,56 @@
-<!DOCTYPE html>
-<html lang="da">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nordicgear.dk sælger nye og brugte reservedele til alle typer MacBooks. Hurtig levering og kvalitetsprodukter.">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 20px;
-      line-height: 1.6;
-    }
-    header, footer {
-      text-align: center;
-      margin-bottom: 30px;
-    }
-    h1, h2 {
-      color: #333;
-    }
-    a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    nav {
-      margin: 20px 0;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 10px;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Nordicgear.dk</h1>
-    <p>Nye og brugte reservedele til MacBook</p>
-    <nav>
-      <a href="https://nordicgear.dk/apple-reservedele/">Reservedele</a> |
-      <a href="https://nordicgear.dk/batterier/">Batterier</a> |
-      <a href="https://nordicgear.dk/tastaturer/">Tastaturer</a>
-    </nav>
-  </header>
+# Nordicgear.dk
 
-  <main>
-    <h2>Reservedele til alle MacBook-modeller</h2>
-    <p>
-      Hos <strong>Nordicgear.dk</strong> finder du et bredt udvalg af både nye og brugte 
-      <a href="https://nordicgear.dk/apple-reservedele/">Apple-reservedele</a>, 
-      som passer til alle slags MacBooks – uanset om du har en MacBook Air, MacBook Pro eller ældre modeller.
-    </p>
+*Nye og brugte reservedele til MacBook*
 
-    <h2>Nye og brugte dele</h2>
-    <p>
-      Vi tilbyder originale, brugte reservedele i høj kvalitet samt helt nye dele, 
-      så du altid kan vælge den løsning, der passer bedst til dit behov og dit budget. 
-      Blandt vores mest populære dele finder du 
-      <a href="https://nordicgear.dk/batterier/">MacBook-batterier</a> 
-      og <a href="https://nordicgear.dk/tastaturer/">MacBook-tastaturer</a>.
-    </p>
+---
 
-    <h2>Hvorfor vælge Nordicgear.dk?</h2>
-    <ul>
-      <li>Stort udvalg af <a href="https://nordicgear.dk/apple-reservedele/">reservedele</a></li>
-      <li>Konkurrencedygtige priser</li>
-      <li>Både nye og brugte dele</li>
-      <li>Hurtig levering fra Danmark</li>
-    </ul>
+## Reservedele til alle MacBook-modeller
 
-    <h2>Kontakt os</h2>
-    <p>
-      Har du spørgsmål til vores produkter eller brug for hjælp til at finde den rigtige reservedel?  
-      Kontakt os på <a href="tel:+4532961330">+45 3296 1330</a>.
-    </p>
-  </main>
+Hos Nordicgear.dk finder du et bredt udvalg af både nye og brugte **Apple-reservedele** til MacBook Air, MacBook Pro og ældre modeller. Vi hjælper dig med at finde den rigtige del – uanset om du vil reparere selv eller få professionel hjælp.
 
-  <footer>
-    <p>&copy; 2025 Nordicgear.dk – Nye og brugte reservedele til MacBook</p>
-  </footer>
-</body>
-</html>
+* Stort sortiment på lager
+* Hurtig levering fra Danmark
+* Kvalitetstestede dele (nyt og brugt)
+
+[[Se alle Apple-reservedele →](https://nordicgear.dk/apple-reservedele/)](https://nordicgear.dk/apple-reservedele/)
+
+---
+
+## Populære kategorier
+
+**Batterier**
+Forlæng din MacBooks levetid med et kvalitetsbatteri. Vi fører både nye og brugte batterier, så du kan vælge efter behov og budget.
+[[Find batterier →](https://nordicgear.dk/batterier/)](https://nordicgear.dk/batterier/)
+
+**Tastaturer**
+Skift defekte taster eller hele tastaturet. Vi har flere layouts og modeller – også til ældre serier.
+[[Se tastaturer →](https://nordicgear.dk/tastaturer/)](https://nordicgear.dk/tastaturer/)
+
+---
+
+## Hvorfor vælge Nordicgear.dk?
+
+* Både **nye** og **brugte** reservedele
+* Konkurrencedygtige priser
+* Rådgivning fra erfarne Mac-specialister
+* Nem bestilling og hurtig afsendelse
+
+---
+
+## Har du brug for hjælp?
+
+Er du i tvivl om kompatibilitet eller valg af del? Kontakt os – vi rådgiver gerne.
+
+**Telefon:** [+45 3296 1330](tel:+4532961330)
+
+---
+
+## Hurtige genveje
+
+* [[Alle Apple-reservedele](https://nordicgear.dk/apple-reservedele/)](https://nordicgear.dk/apple-reservedele/)
+* [[Batterier til MacBook](https://nordicgear.dk/batterier/)](https://nordicgear.dk/batterier/)
+* [[Tastaturer til MacBook](https://nordicgear.dk/tastaturer/)](https://nordicgear.dk/tastaturer/)
+
+---
+
+*© 2025 Nordicgear.dk – Nye og brugte reservedele til MacBook*
